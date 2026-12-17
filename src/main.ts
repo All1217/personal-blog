@@ -2,7 +2,8 @@
 const params = new URLSearchParams(window.location.search)
 const redirectPath = params.get('p')
 if (redirectPath && redirectPath.startsWith('/') && !redirectPath.startsWith('//')) {
-  history.replaceState(null, '', redirectPath)
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  history.replaceState(null, '', `${base}${redirectPath}`)
 }
 
 import { createApp } from 'vue'
