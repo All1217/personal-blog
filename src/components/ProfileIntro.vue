@@ -1,10 +1,7 @@
 <template>
-  <section id="intro" class="intro">
-    <div class="page-wrap intro__grid">
+  <section id="intro" class="intro" :class="{ 'intro--embedded': embedded }">
+    <div class="intro__grid" :class="{ 'page-wrap': !embedded }">
       <div class="intro__copy">
-        <p class="eyebrow">
-          {{ t('intro.basedIn') }} {{ tx(profile.location) }} · {{ tx(profile.availability) }}
-        </p>
         <h1>{{ tx(profile.name) }}</h1>
         <p class="role">{{ tx(profile.role) }}</p>
         <p class="bio">{{ tx(profile.bio) }}</p>
@@ -19,7 +16,7 @@
       </div>
 
       <ul class="stats">
-        <li v-for="stat in profile.stats" :key="stat.value">
+        <li v-for="stat in stats" :key="stat.label.zh">
           <strong>{{ stat.value }}</strong>
           <span>{{ tx(stat.label) }}</span>
         </li>
@@ -29,10 +26,18 @@
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue'
 import { profile } from '../data/profile'
+import { getProfileStats } from '../data/siteStats'
 import { useI18n } from '../composables/useI18n'
 
-const { t, tx } = useI18n()
+defineProps<{
+  embedded?: boolean
+}>()
+
+const { tx, locale } = useI18n()
+
+const stats = computed(() => getProfileStats(locale.value))
 </script>
 
 <style scoped lang="less">
@@ -40,6 +45,10 @@ const { t, tx } = useI18n()
 
 .intro {
   padding: 28px 0 24px;
+
+  &--embedded {
+    padding: 0;
+  }
 
   &__grid {
     display: grid;
@@ -62,7 +71,6 @@ const { t, tx } = useI18n()
   }
 }
 
-.eyebrow,
 .role {
   font-size: 0.84rem;
   color: var(--text-secondary);
@@ -140,7 +148,7 @@ const { t, tx } = useI18n()
   }
 
   .mobile({
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
     li {
       flex-direction: column;

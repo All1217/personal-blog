@@ -14,7 +14,8 @@ export const en = {
     localeToEn: 'Switch to English',
     localeToZh: '切换到中文',
     viewRepo: 'Repo',
-    minutes: 'min',
+    readingTime: 'Reading time: ',
+    minutes: ' min',
     backHome: 'Back to home',
     backToTop: 'Back to top'
   },
@@ -39,6 +40,12 @@ export const en = {
     anime: 'Anime',
     notFound: 'This article was not found',
     toc: 'On this page'
+  },
+  projects: {
+    search: 'Search project names, descriptions, languages, or tags',
+    empty: 'No matching projects',
+    all: 'All',
+    unit: 'projects'
   },
   footer: {
     builtWith: 'Built with Vue 3 · TypeScript · Less',

@@ -5,7 +5,7 @@
       <span class="dot">·</span>
       <time>{{ writing.date }}</time>
       <span class="dot">·</span>
-      <span>{{ writing.readMinutes[locale] }} {{ t('actions.minutes') }}</span>
+      <span>{{ t('actions.readingTime') }}{{ writing.readMinutes[locale] }}{{ t('actions.minutes') }}</span>
     </div>
     <h3>
       <router-link :to="writingPath(writing)">{{ tx(writing.title) }}</router-link>

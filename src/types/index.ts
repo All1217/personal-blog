@@ -27,7 +27,6 @@ export interface Profile {
   availability: Localized
   skills: string[]
   socials: SocialLink[]
-  stats: ProfileStat[]
 }
 
 export interface Project {

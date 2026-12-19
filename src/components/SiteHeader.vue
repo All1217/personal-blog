@@ -4,7 +4,7 @@
       <a class="brand" href="/#intro">{{ t('site.name') }}</a>
 
       <nav class="nav" aria-label="primary">
-        <a href="/#intro">{{ t('nav.intro') }}</a>
+        <router-link to="/intro">{{ t('nav.intro') }}</router-link>
         <template v-for="section in sections" :key="section.id">
           <router-link v-if="section.href" :to="section.href">
             {{ t(section.i18nKey) }}

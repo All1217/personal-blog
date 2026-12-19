@@ -14,6 +14,7 @@ export const zh = {
     localeToEn: 'Switch to English',
     localeToZh: '切换到中文',
     viewRepo: '仓库',
+    readingTime: '阅读时长：',
     minutes: '分钟',
     backHome: '返回首页',
     backToTop: '回到顶部'
@@ -39,6 +40,12 @@ export const zh = {
     anime: '动漫杂谈',
     notFound: '没有找到这篇文章',
     toc: '本文目录'
+  },
+  projects: {
+    search: '搜索项目名称、描述、语言或标签',
+    empty: '没有匹配的项目',
+    all: '全部',
+    unit: '个项目'
   },
   footer: {
     builtWith: '用 Vue 3 · TypeScript · Less 构建',

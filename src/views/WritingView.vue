@@ -23,7 +23,7 @@
                 <span>·</span>
                 <time>{{ writing.date }}</time>
                 <span>·</span>
-                <span>{{ writing.readMinutes[locale] }} {{ t('actions.minutes') }}</span>
+                <span>{{ t('actions.readingTime') }}{{ writing.readMinutes[locale] }}{{ t('actions.minutes') }}</span>
               </p>
               <h1>{{ tx(writing.title) }}</h1>
               <p class="excerpt">{{ tx(writing.excerpt) }}</p>

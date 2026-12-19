@@ -2,8 +2,10 @@
 title: What to Learn About Management Systems
 excerpt: From access control and logging to SSO, microservices, query governance, and AI agents, a look at the engineering behind production-grade management systems.
 date: 2026-12-18
-cover:
+cover: 封面-en.jpg
 ---
+
+![What to Learn About Management Systems: engineering topics from access control to AI](./封面-en.jpg)
 
 Management systems are a very common graduation project topic in computer science: "Library Management System," "Pet Management System," "Food Delivery Ordering System," and so on. The vast majority of such projects stop at ordinary create, read, update, and delete. In industry, however, a management system is far more than CRUD. There really is a fundamental difference between a system someone builds for themselves to learn on and one that has run in a company's production environment for weeks on end and still runs reliably after being tested by countless business scenarios.
 

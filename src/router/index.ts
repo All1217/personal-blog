@@ -8,6 +8,16 @@ const routes: RouteRecordRaw[] = [
     component: () => import('../views/HomePage.vue')
   },
   {
+    path: '/intro',
+    name: 'Intro',
+    component: () => import('../views/IntroView.vue')
+  },
+  {
+    path: '/opensource',
+    name: 'OpenSource',
+    component: () => import('../views/OpenSourceView.vue')
+  },
+  {
     path: '/writing',
     name: 'WritingIndex',
     component: () => import('../views/WritingIndex.vue')

@@ -9,7 +9,8 @@ export const blogSections: BlogSection[] = [
     enabled: true,
     i18nKey: 'sections.opensource',
     subtitleKey: 'sections.opensourceSub',
-    component: OpenSourceSection
+    component: OpenSourceSection,
+    href: '/opensource'
   },
   {
     id: 'writing',
